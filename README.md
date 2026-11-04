@@ -13,6 +13,11 @@ Multi-tenant platform for Argentine accounting firms and their clients. Live MVP
 - Fiscal deadline engine (business days, holidays, provincial jurisdictions, extensions)
 - Client portal (PWA) with real-time messaging and secure document exchange
 
+### 🛰️ [AgTech MRV](https://github.com/mhuici/agro-mrv-satellite) — satellite evidence for regenerative agriculture · *open source, Python*
+- Sentinel-1 SAR + Sentinel-2 time series on Google Earth Engine (NDVI, EVI, BSI, NBR, RVI)
+- Burn detection with dNBR, department benchmark, confidence scoring and PDF reports
+- Validation harness against ground-truth field records
+
 ### ⚖️ MiResguardo — LegalTech SaaS · *2026, founder*
 - RAG assistant over Argentine labor law: chunking, OpenAI embeddings, pgvector, Claude
 - Multi-tenant Next.js 14 + Supabase, signed URLs, access auditing, PKI e-signatures
