@@ -4,7 +4,14 @@
 
 I build multi-tenant SaaS products end to end with TypeScript, Next.js, Vue and PostgreSQL, and I ship most of my code through AI coding assistants (Claude Code and Claude agents), gated by tests I trust.
 
-Most of my recent work lives in private repositories. Here's what it is:
+## 🔓 Open source
+
+- **[agent-harness](https://github.com/mhuici/agent-harness)**: Claude Code plugin for agent-first development. Role-separated subagents (planner, test-writer, implementer, reviewer, security auditor), guard hooks that block test tampering and secret reads, and a replay eval scored by acceptance checks the agent never sees. Zero dependencies.
+- **[job-radar](https://github.com/mhuici/job-radar)**: scheduled agent that screens remote engineering jobs for several people. Deterministic rules first, Claude only on the survivors (forced tool call), every decision audited, precision measured from user verdicts. TypeScript, Supabase, GitHub Actions.
+- **[agro-mrv-satellite](https://github.com/mhuici/agro-mrv-satellite)**: Sentinel-1/2 time series on Google Earth Engine turned into PDF evidence reports for regenerative agriculture, validated against field records. Python.
+- **[tamarindo-reports](https://github.com/mhuici/tamarindo-reports)**: multi-tenant marketing analytics SaaS with ad-platform integrations and AI-written report narratives. Nuxt 3, TypeScript.
+
+## 🔒 Product work (private repositories)
 
 ### 🧾 Adam — SaaS for accounting firms · *2026, co-founder & sole engineer*
 Multi-tenant platform for Argentine accounting firms and their clients. Live MVP.
@@ -12,11 +19,6 @@ Multi-tenant platform for Argentine accounting firms and their clients. Live MVP
 - SOAP integration with ARCA (Argentina's tax agency): signed WSAA tickets, registry lookups, tax notifications
 - Fiscal deadline engine (business days, holidays, provincial jurisdictions, extensions)
 - Client portal (PWA) with real-time messaging and secure document exchange
-
-### 🛰️ [AgTech MRV](https://github.com/mhuici/agro-mrv-satellite) — satellite evidence for regenerative agriculture · *open source, Python*
-- Sentinel-1 SAR + Sentinel-2 time series on Google Earth Engine (NDVI, EVI, BSI, NBR, RVI)
-- Burn detection with dNBR, department benchmark, confidence scoring and PDF reports
-- Validation harness against ground-truth field records
 
 ### ⚖️ MiResguardo — LegalTech SaaS · *2026, founder*
 - RAG assistant over Argentine labor law: chunking, OpenAI embeddings, pgvector, Claude
